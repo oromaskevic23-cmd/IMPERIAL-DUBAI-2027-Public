@@ -137,3 +137,7 @@ This repository contains only the public-facing presentation. Implementation sou
 [IMPERIAL Core public profile](https://github.com/oromaskevic23-cmd) · [Public repository](https://github.com/oromaskevic23-cmd/IMPERIAL-DUBAI-2027-Public)
 
 © IMPERIAL Core. All rights reserved. Third-party marks belong to their respective owners. No software license is granted by this presentation.
+
+## Official IMPERIAL Core links
+
+[Official IMPERIAL Core website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/) · [Founder on GitHub](https://github.com/oromaskevic23-cmd) · [IMPERIAL Core on Hugging Face](https://huggingface.co/IMPERIAL-Core)
