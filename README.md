@@ -1,10 +1,23 @@
+<h1 align="center">IMPERIAL ONE · Dubai 2027</h1>
+<p align="center"><strong>Governed invoice intelligence for finance teams</strong></p>
+<p align="center"><a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/dubai-2027/">Open public walkthrough</a> · <a href="jury/index.html">Jury experience source</a> · <a href="EVIDENCE.md">Verify evidence</a> · <a href="PRODUCT_BRIEF.md">Business value</a></p>
+
+## Jury quick start
+
+1. Open the public walkthrough and select **Invoice exception**: synthetic invoice AED 1,250 vs purchase order AED 1,000, with changed bank details. Difference: **+250 AED**. Human review required; no payment authority.
+2. Compare a matching invoice, unauthorized review and Owner STOP. Matching records never authorize payment.
+3. Inspect the signed checkpoint and independent verification instructions. The signature establishes integrity of the published summary, not independent certification.
+4. Review the proposed paired pilot in [PRODUCT_BRIEF.md](PRODUCT_BRIEF.md). Real customer impact is not measured yet.
+
+**Scope:** independent competition preparation; fixed synthetic public examples, not live model inference. No payment execution, endorsement, admission or award is claimed.
+
 <p align="center">
   <img src="assets/IMPERIAL-DUBAI-2027.png" alt="Dubai Chamber reference artwork — competition context" width="100%">
 </p>
 
 <p align="center"><a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/dubai-2027/"><strong>IMPERIAL Core public project presentation</strong></a></p>
 
-<h1 align="center">IMPERIAL Core — Dubai 2027</h1>
+<h2 align="center">IMPERIAL Core — Dubai 2027</h2>
 <p align="center"><strong>Enterprise AI Agents · Zero Trust · Human Governance · Verifiable Intelligence</strong></p>
 <p align="center">Architecture → Implementation → Evidence</p>
 
