@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="assets/IMPERIAL-ONE-jury-banner.png" alt="IMPERIAL ONE — conceptual artwork of governed invoice intelligence in Dubai" width="100%">
+</p>
+<p align="center"><sub>Concept artwork, not a screenshot or a claim of payment capability. IMPERIAL ONE does not authorize or execute payments.</sub></p>
+
 <h1 align="center">IMPERIAL ONE · Dubai 2027</h1>
 <p align="center"><strong>Governed invoice intelligence for finance teams</strong></p>
 <p align="center"><a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/dubai-2027/">Open public walkthrough</a> · <a href="jury/index.html">Jury experience source</a> · <a href="EVIDENCE.md">Verify evidence</a> · <a href="PRODUCT_BRIEF.md">Business value</a></p>
