@@ -1,4 +1,32 @@
-# Public engineering evidence — 15 November 2026
+# Public engineering evidence
+
+## Invoice review experiment · 18 December 2026
+
+**Would you approve this invoice?** On a synthetic AED 1,000 order, the payable amount matched and the line items checked out. Keeping the invoice bytes identical, we changed one input. When an operator reported new bank details, the advice changed from a suggested match to review. Both cases still required a human decision. The agent has no bank connection.
+
+### What did the text model contribute?
+
+INTERNAL LABORATORY TESTING. We fixed 144 labelled synthetic submissions before scoring, including 100 exceptions and 44 controls. The SHA-256 of the evaluation file was `2ae33a1ee6230ec200612179e1d24787a20442ca1342bc6d0b3ad80c79278b76`. These were developer tests, with no independent reviewers or customer data.
+
+|Method|TP|FN|FP|TN|Precision|Recall|Accuracy|Unknown|Exact route|
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+|Rules|96|4|2|42|97.96%|96.00%|95.83%|22.92%|94.44%|
+|Models|73|27|14|30|83.91%|73.00%|71.53%|19.44%|55.56%|
+|Combined|100|0|10|34|90.91%|100.00%|93.06%|25.00%|90.97%|
+
+A warning, a refusal or an unknown result counts as escalation. Exact routing distinguishes the three. All modes shared intake, document parsing and duplicate refusal. Model results include a flag classifier and a local nearest-neighbour text model. The rules baseline and the combined policy shared the same protective checks. We replayed the routing logic against the observed cases. The combined advice came from the working prototype.
+
+* Three additional exceptions were flagged through note classification. One more was escalated on uncertainty. Eight additional controls also drew alerts. The rules baseline had higher overall accuracy.
+* The text model can flag a delivery concern on an invoice that adds up. The reviewer should verify receipt against a signed record. A suggestion is never payment authority.
+* Four duplicate submissions were refused. The other 140 entered human review. Zero real payments. We checked the authenticated evidence for every accepted case.
+* An earlier 44-submission set remains a separate regression check. The signed November archive below does not cover this experiment.
+
+The next test should compare total investigation time, missed risks and unnecessary work on matched cases with consenting reviewers. No labour savings or commercial results have been established.
+
+---
+
+# Archive · 15 November 2026
+
 
 ## What can be verified
 
