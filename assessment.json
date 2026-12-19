@@ -1,0 +1,63 @@
+{
+  "title": "IMPERIAL Core · Dubai 2027",
+  "verified_on": "2026-12-19",
+  "organization": "IMPERIAL Core",
+  "audience": "Prototype evaluation",
+  "scope": "Developer-run demonstrations with synthetic examples. No independent audit, production availability guarantee, official endorsement or customer outcome is claimed.",
+  "applications": [
+    {
+      "name": "IMPERIAL ONE",
+      "url": "https://imperial-one-dubai-030.onrender.com/",
+      "applicationCategory": "FinanceApplication",
+      "description": "Compares an invoice with a purchase order, flags a reported bank change and requires a human reviewer. Payment stays blocked."
+    },
+    {
+      "name": "Personal Task Planner",
+      "url": "https://imperial-dubai-2027.onrender.com/personal",
+      "applicationCategory": "ProductivityApplication",
+      "description": "Builds a schedule within a time limit, shows what does not fit and recalculates when the priority changes. The preview leaves calendars untouched."
+    },
+    {
+      "name": "Public-Service Navigator",
+      "url": "https://imperial-dubai-2027.onrender.com/societal",
+      "applicationCategory": "ReferenceApplication",
+      "description": "Routes UAE PASS questions to official guidance in English or Arabic, asks for missing details and leaves eligibility decisions to the authority."
+    }
+  ],
+  "local_tests": {
+    "invoice": 116,
+    "personal": 45,
+    "public_services": 32,
+    "guest_integration": 7,
+    "total": 200,
+    "passed": 200
+  },
+  "browser_checks": {
+    "environment": "Isolated remote browser over HTTPS",
+    "viewport_widths_css_px": [
+      390,
+      1440
+    ],
+    "invoice_per_width": 8,
+    "personal_per_width": 3,
+    "public_services_per_width": 5,
+    "total": 32,
+    "passed": 32,
+    "physical_phone_tested": false
+  },
+  "observations": [
+    "An AED 1,250 invoice against an AED 1,000 order produced a review recommendation. A missing or conflicting amount produced unknown. The matched invoice also required human review.",
+    "With 60 minutes available, changing the first priority changed the proposed task. At 75 minutes both tasks fit.",
+    "The navigator distinguished visitor and resident guidance, presented an Arabic source and withheld an eligibility decision."
+  ],
+  "limits": [
+    "Preset inputs only. Preview actions run in temporary sessions.",
+    "An idle service can take time to wake. Outdated guidance is withheld.",
+    "The number of test runs is not a model accuracy measurement."
+  ],
+  "sources": [
+    "https://github.com/oromaskevic23-cmd/IMPERIAL-DUBAI-2027-Public/blob/main/EVIDENCE.md",
+    "https://dgov.tdra.gov.ae/en/services/uae-pass",
+    "https://dgov.tdra.gov.ae/ar/services/uae-pass"
+  ]
+}

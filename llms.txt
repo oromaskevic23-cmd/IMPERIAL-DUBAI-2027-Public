@@ -1,0 +1,21 @@
+# IMPERIAL Core · Dubai 2027
+
+> Three interactive prototypes use synthetic examples. A reviewer can change inputs and inspect the decision before any action is taken.
+
+- [Demonstrations](https://imperial-dubai-2027.onrender.com/)
+- [Test methods and limits](https://imperial-dubai-2027.onrender.com/evidence)
+- [Results in JSON](https://imperial-dubai-2027.onrender.com/evidence.json)
+
+## Applications
+
+- [IMPERIAL ONE](https://imperial-one-dubai-030.onrender.com/) — Compares an invoice with a purchase order, flags a reported bank change and requires a human reviewer. Payment stays blocked.
+- [Personal Task Planner](https://imperial-dubai-2027.onrender.com/personal) — Builds a schedule within a time limit, shows what does not fit and recalculates when the priority changes. The preview leaves calendars untouched.
+- [Public-Service Navigator](https://imperial-dubai-2027.onrender.com/societal) — Routes UAE PASS questions to official guidance in English or Arabic, asks for missing details and leaves eligibility decisions to the authority.
+
+## Evidence
+
+- [Invoice evaluation](https://github.com/oromaskevic23-cmd/IMPERIAL-DUBAI-2027-Public/blob/main/EVIDENCE.md) — developer experiments with labelled synthetic submissions.
+- [UAE PASS in English](https://dgov.tdra.gov.ae/en/services/uae-pass)
+- [UAE PASS in Arabic](https://dgov.tdra.gov.ae/ar/services/uae-pass)
+
+Developer-run demonstrations with synthetic examples. No independent audit, production availability guarantee, official endorsement or customer outcome is claimed.

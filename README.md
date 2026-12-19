@@ -5,16 +5,23 @@
 
 <h1 align="center">IMPERIAL ONE · Dubai 2027</h1>
 <p align="center"><strong>Governed invoice intelligence for finance teams</strong></p>
-<p align="center"><a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/dubai-2027/">Open public walkthrough</a> · <a href="jury/index.html">Jury experience source</a> · <a href="EVIDENCE.md">Verify evidence</a> · <a href="PRODUCT_BRIEF.md">Business value</a></p>
+<p align="center"><a href="https://imperial-dubai-2027.onrender.com/"><strong>Try the three agents</strong></a> · <a href="https://imperial-dubai-2027.onrender.com/evidence">How to verify the results</a> · <a href="EVIDENCE.md">Engineering evidence</a></p>
 
 ## Jury quick start
 
-1. Open the public walkthrough and select **Invoice exception**: synthetic invoice AED 1,250 vs purchase order AED 1,000, with changed bank details. Difference: **+250 AED**. Human review required; no payment authority.
-2. Compare a matching invoice, unauthorized review and Owner STOP. Matching records never authorize payment.
-3. Inspect the signed checkpoint and independent verification instructions. The signature establishes integrity of the published summary, not independent certification.
-4. Review the proposed paired pilot in [PRODUCT_BRIEF.md](PRODUCT_BRIEF.md). Real customer impact is not measured yet.
+Can a matching invoice still need investigation? Open [IMPERIAL ONE](https://imperial-one-dubai-030.onrender.com/), select **Exact match**, then **Bank change**. Compare the invoice fingerprints in the source panel. The input document is identical. The new bank information changes the recommendation. Both outcomes require human review and display **PAYMENT BLOCKED**.
 
-**Scope:** independent competition preparation; fixed synthetic public examples, not live model inference. No payment execution, endorsement, admission or award is claimed.
+| Demonstration | Change one input | Check the result | Limit of authority |
+|---|---|---|---|
+| [IMPERIAL ONE](https://imperial-one-dubai-030.onrender.com/) | Choose a missing or conflicting total | The recommendation changes to unknown | No payment or bank connection |
+| [Personal Task Planner](https://imperial-dubai-2027.onrender.com/personal) | Increase the time available from 60 to 75 minutes | Both the 45-minute proposal and 30-minute call now fit | No calendar write |
+| [Public-Service Navigator](https://imperial-dubai-2027.onrender.com/societal) | Switch from visitor to resident, then try “I need help” | Guidance changes with the request. Ambiguity leads to clarification | No application or eligibility decision |
+
+On 19 December 2026, 32 browser runs passed using synthetic examples at 390 and 1440 CSS pixels. The local engineering checks covered 116 invoice tests, 45 planning tests, 32 navigation tests and 7 integration tests. The browser runs and local tests measure different things. Repeating scenarios at two viewport widths does not measure real-world accuracy.
+
+[View the test record](assessment.json) · [Read the text index](llms.txt) · [Inspect application metadata](https://imperial-dubai-2027.onrender.com/directory.jsonld) · [Business brief](PRODUCT_BRIEF.md)
+
+The demos use temporary sessions and a limited set of inputs. A sleeping service can take about a minute to start. All results are internal. No independent certification, commercial performance or competition endorsement is claimed.
 
 <p align="center">
   <img src="assets/IMPERIAL-DUBAI-2027.png" alt="Dubai Chamber reference artwork — competition context" width="100%">
@@ -28,7 +35,7 @@
 
 > Independent competition preparation by IMPERIAL Core. The Dubai Chamber reference artwork identifies the intended competition context; it does not establish partnership, endorsement, registration acceptance or affiliation.
 
-<p align="center"><a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/dubai-2027/">Public interactive walkthrough</a> · <a href="EVIDENCE.md">Verify evidence</a> · <a href="PRODUCT_BRIEF.md">Product brief</a> · <a href="SECURITY.md">Security & trust</a></p>
+<p align="center"><a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/dubai-2027/">Archived walkthrough</a> · <a href="EVIDENCE.md">Verify evidence</a> · <a href="PRODUCT_BRIEF.md">Product brief</a> · <a href="SECURITY.md">Security & trust</a></p>
 
 ## Governed Invoice Exception Agent
 
@@ -53,7 +60,7 @@ These are the canonical design principles of IMPERIAL Core. The competition prot
 
 **One ecosystem, a bounded competition product.** IMPERIAL Core uses **Digital State** as an engineering vision for shared agent identity, mission governance, security and evidence, **not** as a claim of legal statehood, existing production integration or competition affiliation. Its repositories are specialized engineering boundaries, not dozens of separately operating companies. The competition agent remains an original, controlled prototype, with crypto infrastructure completely excluded. For external reviewers: [unified architecture and tested handoffs](https://github.com/oromaskevic23-cmd/oromaskevic23-cmd/blob/main/docs/UNIFIED_ECOSYSTEM_EVIDENCE.md) · [machine-readable public evidence index](https://github.com/oromaskevic23-cmd/oromaskevic23-cmd/blob/main/docs/EVIDENCE_INDEX.json).
 
-## Interactive public walkthrough
+## Archived interactive walkthrough
 
 [Explore four illustrative scenarios](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/dubai-2027/#walkthrough): matching invoice, invoice exception, unauthorized review and owner emergency stop. The walkthrough uses fixed synthetic examples and is not a live execution of the private agent. It accepts no business data and performs no payment or external action.
 
@@ -130,7 +137,7 @@ These are developer-run research results on supported text layouts, not a deploy
 node release-audit.mjs
 ```
 
-## Triple Crown — three candidate submissions
+## Triple Crown — earlier local experiments
 
 The championship permits multiple applications under one participant enrolment. IMPERIAL Core is preparing three distinct original candidates. Admission, eligibility and simultaneous award receipt remain unconfirmed.
 
@@ -140,7 +147,7 @@ The championship permits multiple applications under one participant enrolment. 
 | Personal | Missed obligations and overbooked schedules | Local consent-bound planner: 12/12 tests, two tasks saved in a synthetic demo |
 | Societal | Navigating public services across languages | Source-linked local checklist: 12/12 tests, three steps marked complete in an Arabic demo |
 
-The two additional candidates are deterministic developer-run prototypes, not yet LLM-powered autonomous agents, deployed services, independent QA or validated customer impact. The societal workflow does not submit an official application or claim government affiliation. All data in these experiments are synthetic. The 24 tests are separate from earlier business regression counts and signed checkpoints. See [Triple Crown preparation](TRIPLE_CROWN.md).
+The guest planner and navigator run selected examples on the server. Stored tasks and completed checklists in the table describe earlier local experiments. The guest previews discard temporary data and cannot file an application. See [the original preparation record](TRIPLE_CROWN.md).
 
 ## Competition preparation
 
