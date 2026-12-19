@@ -9,6 +9,10 @@
 
 ## Jury quick start
 
+**Alexander Nikolaevich Romaskevich** is the creator, founder, owner and CEO of IMPERIAL Core. [Project attribution and live demonstrations](https://imperial-dubai-2027.onrender.com/#founder).
+
+**One-page summaries in English** &nbsp; [Business PDF](dubai-2027/Business-Summary-EN.pdf) · [Personal PDF](dubai-2027/Personal-Summary-EN.pdf) · [Societal PDF](dubai-2027/Societal-Summary-EN.pdf)
+
 Can a matching invoice still need investigation? Open [IMPERIAL ONE](https://imperial-one-dubai-030.onrender.com/), select **Exact match**, then **Bank change**. Compare the invoice fingerprints in the source panel. The input document is identical. The new bank information changes the recommendation. Both outcomes require human review and display **PAYMENT BLOCKED**.
 
 | Demonstration | Change one input | Check the result | Limit of authority |
@@ -17,7 +21,9 @@ Can a matching invoice still need investigation? Open [IMPERIAL ONE](https://imp
 | [Personal Task Planner](https://imperial-dubai-2027.onrender.com/personal) | Increase the time available from 60 to 75 minutes | Both the 45-minute proposal and 30-minute call now fit | No calendar write |
 | [Public-Service Navigator](https://imperial-dubai-2027.onrender.com/societal) | Switch from visitor to resident, then try “I need help” | Guidance changes with the request. Ambiguity leads to clarification | No application or eligibility decision |
 
-On 19 December 2026, 32 browser runs passed using synthetic examples at 390 and 1440 CSS pixels. The local engineering checks covered 116 invoice tests, 45 planning tests, 32 navigation tests and 7 integration tests. The browser runs and local tests measure different things. Repeating scenarios at two viewport widths does not measure real-world accuracy.
+**19 December 2026 update.** The planner explains which task fits, and both preview forms can be reset. Nine integration checks passed, including the original seven and two new checks for discovery data and response headers. A fresh HTTPS run after publication verified 32 decisions and both health endpoints. Resetting the form clears the displayed result. Every new request runs in a separate temporary session.
+
+**Earlier baseline.** On 19 December 2026, 32 browser runs passed using synthetic examples at 390 and 1440 CSS pixels. The local engineering checks covered 116 invoice tests, 45 planning tests, 32 navigation tests and 7 integration tests. The browser runs and local tests measure different things. Repeating scenarios at two viewport widths does not measure real-world accuracy.
 
 [View the test record](assessment.json) · [Read the text index](llms.txt) · [Inspect application metadata](https://imperial-dubai-2027.onrender.com/directory.jsonld) · [Business brief](PRODUCT_BRIEF.md)
 
@@ -157,7 +163,7 @@ This repository contains only the public-facing presentation. Implementation sou
 
 ## Founder
 
-**Alexander Romaskevich** — Founder · Owner · CEO, IMPERIAL Core.
+**Alexander Nikolaevich Romaskevich** · Creator, founder, owner and CEO of IMPERIAL Core.
 
 [IMPERIAL Core public profile](https://github.com/oromaskevic23-cmd) · [Public repository](https://github.com/oromaskevic23-cmd/IMPERIAL-DUBAI-2027-Public)
 
